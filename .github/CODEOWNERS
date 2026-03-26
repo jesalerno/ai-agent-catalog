@@ -1,0 +1,8 @@
+# Default owner for everything
+* @org/ai-instructions-maintainers
+
+# Higher-assurance directories — require domain expert review
+/compliance/ @org/compliance-team @org/ai-instructions-maintainers
+/standards/ @org/standards-team @org/ai-instructions-maintainers
+/schemas/ @org/ai-instructions-maintainers
+/bundles/ @org/ai-instructions-maintainers

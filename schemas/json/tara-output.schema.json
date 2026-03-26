@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TARAOutput",
+  "description": "Structured output schema: TARAOutput",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "scope": {
+      "type": "string"
+    },
+    "assets": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "threat_scenarios": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "risk_ratings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "mitigations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "scope",
+    "assets",
+    "threat_scenarios",
+    "mitigations"
+  ]
+}

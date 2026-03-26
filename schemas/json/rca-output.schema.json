@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RCAOutput",
+  "description": "Structured output schema: RCAOutput",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "problem_statement": {
+      "type": "string"
+    },
+    "impact": {
+      "type": "string"
+    },
+    "timeline": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "five_whys": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 5,
+      "maxItems": 5
+    },
+    "root_cause": {
+      "type": "string"
+    },
+    "corrective_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "preventive_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "problem_statement",
+    "impact",
+    "five_whys",
+    "root_cause",
+    "corrective_actions",
+    "preventive_actions"
+  ]
+}

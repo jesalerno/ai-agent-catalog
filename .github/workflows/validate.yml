@@ -1,0 +1,23 @@
+name: Validate repository
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate repo structure
+        run: python3 tools/validators/validate_repo.py --repo .
+
+      - name: Lint schemas
+        run: python3 tools/validators/lint_schemas.py --schemas-dir schemas/json

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ReleaseComplianceChecklist",
+  "description": "Structured output schema: ReleaseComplianceChecklist",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "release_version": {
+      "type": "string"
+    },
+    "date": {
+      "type": "string"
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_links": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "release_version",
+    "date",
+    "checks"
+  ]
+}
